@@ -2,7 +2,7 @@
   "lockfileVersion": 1,
   "workspaces": {
     "": {
-      "name": "vue-project",
+      "name": "cadastro-alunos",
       "dependencies": {
         "vue": "^3.5.32",
       },
